@@ -15,9 +15,9 @@
     "install:app": "forge install"
   },
   "dependencies": {
-    "@forge/api": "^8.0.4",
-    "@forge/kvs": "^2.0.4",
-    "@forge/react": "^12.1.2",
+    "@forge/api": "^8.5.1",
+    "@forge/kvs": "^2.1.3",
+    "@forge/react": "^12.6.0",
     "@forge/resolver": "^2.0.0",
     "react": "^18.3.1"
   },
@@ -27,7 +27,7 @@
     "@babel/preset-react": "^8.0.1",
     "@babel/preset-typescript": "^8.0.7",
     "@eslint/js": "^10.0.1",
-    "@forge/cli": "^15.1.0",
+    "@forge/cli": "^16.0.0",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
